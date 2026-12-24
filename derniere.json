@@ -8,15 +8,15 @@
   },
   "test": {
    "nom": "PlunizTest.apk",
-   "version": "0.30.5",
-   "taille": 15132485,
-   "sha256": "d35dd938760cd4941c01781593d86d0c12dd8f2706cbb9e91cd66bd7c28473e2"
+   "version": "0.31.0",
+   "taille": 15138920,
+   "sha256": "e6a940117dc19b0879e15da96ea01e26cc6e9f516e86449b9dcb1c79b29a19fd"
   },
   "dev": {
    "nom": "PlunizDev.apk",
-   "version": "0.30.5",
-   "taille": 15131878,
-   "sha256": "24d4bde838c8eec5473ee00edaaef0062e831e460e2d86cba902b95b8fdf3100"
+   "version": "0.31.0",
+   "taille": 15138300,
+   "sha256": "33db84b03f069f3deba44d7cf26803822f8e54a35d2ad5a024ad35860a9436bd"
   }
  }
 }
