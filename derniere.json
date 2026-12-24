@@ -2,9 +2,9 @@
  "fichiers": {
   "client": {
    "nom": "Pluniz.apk",
-   "version": "0.30.3",
-   "taille": 15123089,
-   "sha256": "dc85e058ad719d060daaf023545106fc329e6e931452bfd3d0611fe129ac0091"
+   "version": "0.31.0",
+   "taille": 15138439,
+   "sha256": "25700f7e165f7b1d8e6c04534c4d4dfd53415ba5858de6db4a3a96b281c5a289"
   },
   "test": {
    "nom": "PlunizTest.apk",
