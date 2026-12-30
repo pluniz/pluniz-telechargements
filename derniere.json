@@ -2,21 +2,21 @@
  "fichiers": {
   "client": {
    "nom": "Pluniz.apk",
-   "version": "0.37.4",
-   "taille": 20472118,
-   "sha256": "efed2340ab5d109c459a9618205bd41db2d7e782e4aa29bcff0096d49546be62"
+   "version": "0.37.5",
+   "taille": 20478811,
+   "sha256": "7590edb3bb5cff47e1691151f62f68c1e493b8e5962182cff853d0734aad13c9"
   },
   "test": {
    "nom": "PlunizTest.apk",
-   "version": "0.37.4",
-   "taille": 20473186,
-   "sha256": "428deb78bb62fd5a74e31399a4e5cdf25a28b49dc1251132635b1ef4725d6537"
+   "version": "0.37.5",
+   "taille": 20479866,
+   "sha256": "205ce442ad9c924ea13c4d678b317723432f0270ca082d13fc01cae668e8f3a6"
   },
   "dev": {
    "nom": "PlunizDev.apk",
-   "version": "0.37.4",
-   "taille": 20472383,
-   "sha256": "534b7f568739b55b1a7af72ab2508253ec4cc5961824b5296414029fd9cdcd74"
+   "version": "0.37.5",
+   "taille": 20479074,
+   "sha256": "b321e99eac8bb2a6a96f2218816661f11acf38539b783053ef996b2e189fe347"
   }
  }
 }
